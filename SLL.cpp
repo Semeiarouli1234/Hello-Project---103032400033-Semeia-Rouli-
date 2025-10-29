@@ -1,4 +1,6 @@
 #include "SLL.h"
+// File tugas besar Semeia Rouli Sinaga - 103032400033
+
 
 void searchElement(List L, infotype x) {
     address current;
